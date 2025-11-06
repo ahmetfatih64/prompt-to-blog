@@ -1,0 +1,16 @@
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Next.js build output
+/.next/
+/out/
+
+# Other
+/build
+/dist
+/.DS_Store
+*.log
+.env.local
